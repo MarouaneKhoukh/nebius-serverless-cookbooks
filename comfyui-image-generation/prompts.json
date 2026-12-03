@@ -1,0 +1,5 @@
+[
+  {"id": "canal", "seed": 0, "prompt": "A small blue robot watering tulips beside an Amsterdam canal, bright spring morning, colorful buildings, detailed cinematic photograph"},
+  {"id": "greenhouse", "seed": 21, "prompt": "Editorial photograph of a small yellow gardening robot trimming a tomato vine in a glass greenhouse, soft morning light, close-up"},
+  {"id": "rooftop", "seed": 42, "prompt": "Wide architectural photograph of a small red robot tending a rooftop vegetable garden, city skyline in the distance, late afternoon sunlight"}
+]

@@ -17,3 +17,5 @@ More cookbooks:
 - [Evaluate a Model on a Real Test Set](model-evaluation/README.md) — score 3,080 BANKING77 predictions, compare a CPU baseline and inspect the mistakes.
 - [Fine-Tune Qwen on Real Banking Questions](fine-tuning-with-checkpoints/README.md) — train on 1,540 BANKING77 questions, resume a full checkpoint in a new Job and evaluate on 308 held-out questions.
 - [Search Your Photos and Create New Images](photo-video-ai-search/README.md) — search photos with Qwen3-VL and create missing images with FLUX.
+- [Test Whether Qwen Picks the Right Tool After a Prompt Change](tool-prompt-regression/README.md) — compare two prompts on 2,000 requests and inspect the tool choices that changed.
+- [Generate a Batch of Images with ComfyUI](comfyui-image-generation/README.md) — render three SDXL Turbo prompts in a preemptible GPU Job and save the PNGs to Object Storage.

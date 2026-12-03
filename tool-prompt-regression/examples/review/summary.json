@@ -1,0 +1,163 @@
+{
+  "cases": 2000,
+  "correct": {
+    "current": 1972,
+    "candidate": 1969
+  },
+  "accuracy_percent": {
+    "current": 98.6,
+    "candidate": 98.45
+  },
+  "delta_pp": -0.15,
+  "outcomes": {
+    "both correct": 1964,
+    "both wrong": 23,
+    "fixed": 5,
+    "regressed": 8
+  },
+  "invalid": {
+    "current": 0,
+    "candidate": 5
+  },
+  "confusions": {
+    "current": [
+      {
+        "expected": "bazi-calculator-getBaziDetail",
+        "predicted": "bazi-calculator-buildBaziFromSolarDatetime",
+        "count": 7
+      },
+      {
+        "expected": "pinterest-mcp-server-pinterest_search",
+        "predicted": "pinterest-mcp-server-pinterest_search_and_download",
+        "count": 5
+      },
+      {
+        "expected": "weather-forecast-server-get_weather_by_coordinates",
+        "predicted": "weather-forecast-server-get_weather",
+        "count": 3
+      },
+      {
+        "expected": "bazi-calculator-buildBaziFromSolarDatetime",
+        "predicted": "bazi-calculator-getBaziDetail",
+        "count": 2
+      },
+      {
+        "expected": "united-states-weather-get_hourly_forecast",
+        "predicted": "united-states-weather-get_weather_forecast",
+        "count": 2
+      },
+      {
+        "expected": "united-states-weather-get_hourly_forecast",
+        "predicted": "united-states-weather-get_weather_alerts",
+        "count": 2
+      },
+      {
+        "expected": "math-server-multiply",
+        "predicted": "math-server-add",
+        "count": 2
+      },
+      {
+        "expected": "weather-forecast-server-with-ai-assistant-get_weather",
+        "predicted": "weather-forecast-server-with-ai-assistant-get_weather_by_coordinates",
+        "count": 1
+      },
+      {
+        "expected": "time-server-get_current_time",
+        "predicted": "time-server-convert_time",
+        "count": 1
+      },
+      {
+        "expected": "virtual-traveling-bot-get_traveler_location",
+        "predicted": "virtual-traveling-bot-get_traveler_view_info",
+        "count": 1
+      },
+      {
+        "expected": "weather-forecast-server-with-ai-assistant-chat_weather_assistant",
+        "predicted": "weather-forecast-server-with-ai-assistant-get_weather_by_city",
+        "count": 1
+      },
+      {
+        "expected": "united-states-weather-get_weather_forecast",
+        "predicted": "united-states-weather-get_hourly_forecast",
+        "count": 1
+      }
+    ],
+    "candidate": [
+      {
+        "expected": "bazi-calculator-getBaziDetail",
+        "predicted": "bazi-calculator-buildBaziFromSolarDatetime",
+        "count": 6
+      },
+      {
+        "expected": "pinterest-mcp-server-pinterest_search",
+        "predicted": "pinterest-mcp-server-pinterest_search_and_download",
+        "count": 6
+      },
+      {
+        "expected": "bazi-calculator-buildBaziFromSolarDatetime",
+        "predicted": "bazi-calculator-getBaziDetail",
+        "count": 3
+      },
+      {
+        "expected": "math-operations-server-multiply",
+        "predicted": "(invalid)",
+        "count": 2
+      },
+      {
+        "expected": "math-server-multiply",
+        "predicted": "(invalid)",
+        "count": 2
+      },
+      {
+        "expected": "united-states-weather-get_hourly_forecast",
+        "predicted": "united-states-weather-get_weather_alerts",
+        "count": 2
+      },
+      {
+        "expected": "weather-forecast-server-get_weather_by_coordinates",
+        "predicted": "weather-forecast-server-get_weather",
+        "count": 2
+      },
+      {
+        "expected": "bazi-calculator-buildBaziFromLunarDatetime",
+        "predicted": "bazi-calculator-getBaziDetail",
+        "count": 1
+      },
+      {
+        "expected": "pok\u00e9mon-information-server-pokemon_query",
+        "predicted": "(invalid)",
+        "count": 1
+      },
+      {
+        "expected": "weather-forecast-server-with-ai-assistant-get_weather",
+        "predicted": "weather-forecast-server-with-ai-assistant-get_weather_by_coordinates",
+        "count": 1
+      },
+      {
+        "expected": "united-states-weather-get_hourly_forecast",
+        "predicted": "united-states-weather-get_weather_forecast",
+        "count": 1
+      },
+      {
+        "expected": "calculator-mul",
+        "predicted": "calculator-add",
+        "count": 1
+      },
+      {
+        "expected": "virtual-traveling-bot-get_traveler_location",
+        "predicted": "virtual-traveling-bot-get_traveler_view_info",
+        "count": 1
+      },
+      {
+        "expected": "weather-forecast-server-with-ai-assistant-chat_weather_assistant",
+        "predicted": "weather-forecast-server-with-ai-assistant-get_weather_by_city",
+        "count": 1
+      },
+      {
+        "expected": "united-states-weather-get_weather_forecast",
+        "predicted": "united-states-weather-get_hourly_forecast",
+        "count": 1
+      }
+    ]
+  }
+}

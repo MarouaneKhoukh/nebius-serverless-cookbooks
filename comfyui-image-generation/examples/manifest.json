@@ -1,0 +1,31 @@
+{
+  "model": "stabilityai/sdxl-turbo",
+  "revision": "71153311d3dbb46851df1931d3ca6e939de83304",
+  "comfyui_revision": "72212fef660bcd7d9702fa52011d089c027a64d8",
+  "images": [
+    {
+      "id": "canal",
+      "file": "images/canal.png",
+      "seed": 0,
+      "prompt": "A small blue robot watering tulips beside an Amsterdam canal, bright spring morning, colorful buildings, detailed cinematic photograph",
+      "sha256": "031ee5dc67b4322f6b78ac19b7aa86149266a37e07ac704568811ea26e5e8eac",
+      "reused": false
+    },
+    {
+      "id": "greenhouse",
+      "file": "images/greenhouse.png",
+      "seed": 21,
+      "prompt": "Editorial photograph of a small yellow gardening robot trimming a tomato vine in a glass greenhouse, soft morning light, close-up",
+      "sha256": "dcb03f4f13138692a46860bffbf000bf8ac9adf989a5fe8510396b74e5149cb7",
+      "reused": false
+    },
+    {
+      "id": "rooftop",
+      "file": "images/rooftop.png",
+      "seed": 42,
+      "prompt": "Wide architectural photograph of a small red robot tending a rooftop vegetable garden, city skyline in the distance, late afternoon sunlight",
+      "sha256": "9b874588c29a01b1c4a868f72a3c03dcef2e4fe464b936c162d309d1fd9ff776",
+      "reused": false
+    }
+  ]
+}
